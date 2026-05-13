@@ -85,4 +85,4 @@ Tauqeer Aabid
 Aspiring Data Analyst | Power BI Enthusiast
 
 📊 Dashboard Preview / 📷 screenshort
-show that the dashboard looks like. - ![Alt text]( https://github.com/tauqeeraabid94/Store-Sales-Dashnoard/blob/main/Store%20Sales%20Dashboard%20.png )
+show that the dashboard looks like. - ![Alt text](https://github.com/tauqeeraabid94/Store-Sales-Dashnoard/blob/main/Store%20Sales%20Dashboard%20.png)
